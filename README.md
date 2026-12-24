@@ -2,7 +2,7 @@
 
 A desktop tool that runs rule-based quality checks on EPUB files (metadata, cover, formatting, tables, duplicated text, links/TOC, images, typos, missing content).
 
-> Built with the help of **Claude** (Anthropic), starting from an original script by the repository owner.
+> Built with the help of **Claude** (Sonnet 5.6), starting from an original script by the repository owner.
 
 ## Install and run
     pip install -r requirements.txt
